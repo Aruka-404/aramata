@@ -1,0 +1,219 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="calibration">Kalibrasi</string>
+    <string name="calibration_end">Hentikan Kalibrasi</string>
+    <string name="instruction">Mohon lihat lingkaran merah di empat sudut dan bagian tengah</string>
+    <string name="cursor_settings">Pengaturan Kursor</string>
+    <string name="settings">Pengaturan</string>
+    <string name="about">Tentang</string>
+    <string name="app_logo">Logo Aplikasi</string>
+    <string name="app_footer">Hak Cipta 2025 AramataAI</string>
+    <string name="start_gaze_tracking">Mulai Pelacakan Tatapan</string>
+    <string name="stop_gaze_tracking">Hentikan Pelacakan Tatapan</string>
+    <string name="gaze_tracking_active">Pelacakan Tatapan Aktif</string>
+    <string name="cursor_overlay_running">Overlay kursor sedang berjalan</string>
+    <string name="overlay_permission_required">Izin overlay diperlukan</string>
+    <string name="gaze_tracking_started">Pelacakan tatapan dimulai</string>
+    <string name="gaze_tracking_stopped">Pelacakan tatapan dihentikan</string>
+    <string name="overlay_controls_open">Buka kontrol overlay</string>
+    <string name="overlay_controls_close">Tutup kontrol overlay</string>
+    <string name="overlay_action_pause_cursor">Jeda Kursor</string>
+    <string name="overlay_action_resume_cursor">Lanjutkan Kursor</string>
+    <string name="overlay_action_settings">Pengaturan</string>
+    <string name="overlay_action_stop_overlay">Hentikan Overlay</string>
+    <string name="cursor_pause_enabled">Gerakan kursor dijeda</string>
+    <string name="cursor_pause_disabled">Gerakan kursor dilanjutkan</string>
+    <string name="overlay_cursor_hide">Sembunyikan tampilan kursor</string>
+    <string name="overlay_cursor_restore">Kembalikan opasitas kursor</string>
+    <string name="cursor_hidden_enabled">Tampilan kursor disembunyikan</string>
+    <string name="cursor_hidden_disabled">Opasitas kursor dipulihkan</string>
+    <string name="grant_permissions">Mohon berikan semua izin yang diperlukan</string>
+    <string name="starting_gaze_tracking_overlay">Memulai overlay pelacakan tatapan...</string>
+    <string name="btn_close">Tutup</string>
+    <string name="btn_cancel">Batal</string>
+    <string name="btn_continue">Lanjutkan</string>
+    <string name="btn_grant">Beri Izin</string>
+    <string name="back">Kembali</string>
+    <string name="quick_presets">Preset Cepat</string>
+    <string name="responsiveness">Responsivitas</string>
+    <string name="smoothness">Kehalusan</string>
+    <string name="speed">Kecepatan</string>
+    <string name="animation_duration">Durasi Animasi</string>
+    <string name="cursor_size">Ukuran</string>
+    <string name="margins">Margin</string>
+    <string name="min_movement_threshold">Ambang Gerak Minimum</string>
+    <string name="cursor_opacity">Transparansi</string>
+    <string name="prediction_enabled">Aktifkan Prediksi</string>
+    <string name="highlight_enabled">Aktifkan Sorotan</string>
+    <string name="reset_to_defaults">Reset Default</string>
+    <string name="Log">Log</string>
+
+    <string name="language">Bahasa</string>
+    <string name="language_english">English</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_changed">Bahasa diubah ke %1$s</string>
+    <string name="language_short_english">ENG</string>
+    <string name="language_short_indonesian">ID</string>
+    <string name="language_toggle_format">Lang : %1$s</string>
+    <string name="language_toggle_placeholder">Lang : ID</string>
+    <string name="cursor_settings_subtitle">Atur respons, gerakan, dan tampilan kursor tatapan.</string>
+    <string name="cursor_settings_live_status">Pembaruan langsung</string>
+    <string name="cursor_settings_live_description">Atur pengaturan cursor.</string>
+    <string name="cursor_settings_quick_setup_title">Pengaturan cepat</string>
+    <string name="cursor_settings_quick_setup_summary">Pilih preset sebelum menyesuaikan lebih rinci.</string>
+    <string name="cursor_settings_motion_title">Gerakan kursor</string>
+    <string name="cursor_settings_motion_summary">Seimbangkan kecepatan, kehalusan, dan kestabilan agar kursor tatapan bisa mencapai target tanpa drift.</string>
+    <string name="cursor_settings_appearance_title">Tampilan kursor</string>
+    <string name="cursor_settings_appearance_summary">Sesuaikan ukuran, batas gerak, dan visibilitas untuk penargetan yang lebih mudah.</string>
+    <string name="cursor_settings_smart_title">Bantuan cerdas</string>
+    <string name="cursor_settings_gesture_actions_title">Aksi gesture</string>
+    <string name="gesture_double_blink_tap">Double blink untuk tap</string>
+    <string name="gesture_left_wink_blink_back">Wink kiri + blink: Kembali</string>
+    <string name="gesture_right_wink_blink_home">Wink kanan + blink: Home</string>
+    <string name="gesture_left_wink_left_wink_scroll_up">Wink kiri + wink kiri: Scroll naik</string>
+    <string name="gesture_right_wink_right_wink_scroll_down">Wink kanan + wink kanan: Scroll turun</string>
+    <string name="responsiveness_hint">Mengatur seberapa cepat kursor merespons perpindahan tatapan.</string>
+    <string name="smoothness_hint">Nilai lebih tinggi mengurangi jitter dan membuat gerakan lebih stabil.</string>
+    <string name="speed_hint">Menentukan kecepatan dasar perpindahan kursor di layar.</string>
+    <string name="animation_duration_hint">Animasi lebih panjang terasa lebih halus tetapi sedikit lebih lambat.</string>
+    <string name="cursor_size_hint">Perbesar kursor jika Anda ingin pelacakan visual yang lebih mudah.</string>
+    <string name="margins_hint">Menjaga kursor tetap menjauh dari tepi layar agar penargetan lebih aman.</string>
+    <string name="min_movement_threshold_hint">Abaikan gerakan mata kecil untuk mengurangi pergeseran tidak sengaja.</string>
+    <string name="cursor_opacity_hint">Opasitas lebih rendah membuat overlay tidak terlalu mengganggu.</string>
+    <string name="prediction_enabled_summary">Memprediksi arah kursor untuk mengurangi jeda yang terasa.</string>
+
+    <string name="cursor_preset_precision">Presisi</string>
+    <string name="cursor_preset_calibration">Kalibrasi</string>
+    <string name="cursor_preset_smooth">Halus</string>
+    <string name="cursor_preset_balanced">Seimbang</string>
+    <string name="cursor_preset_custom">Kustom</string>
+    <string name="cursor_preset_applied">Preset %1$s diterapkan</string>
+    <string name="speed_label_slow">Lambat</string>
+    <string name="speed_label_neutral">Normal</string>
+    <string name="speed_label_fast">Cepat</string>
+    <string name="cursor_speed_value_format">%1$s (%2$s)</string>
+    <string name="cursor_value_milliseconds">%1$d ms</string>
+    <string name="cursor_value_pixels">%1$d px</string>
+    <string name="cursor_value_percent">%1$d%%</string>
+    <string name="cursor_settings_default_restored">Pengaturan default dipulihkan</string>
+
+    <string name="service_already_running">Layanan sudah berjalan</string>
+    <string name="main_starting">Memulai...</string>
+    <string name="starting_eye_tracking">Memulai pelacakan mata...</string>
+    <string name="permissions_required_for_calibration">Izin diperlukan untuk kalibrasi</string>
+    <string name="main_overlay_running_button">Overlay Berjalan</string>
+    <string name="main_start_eye_tracking_button">Mulai Pelacakan Mata</string>
+    <string name="main_calibration_required_button">Kalibrasi Diperlukan</string>
+    <string name="calibration_required_before_tracking">Lakukan kalibrasi terlebih dahulu sebelum mulai pelacakan mata.</string>
+    <string name="permission_name_camera">Kamera</string>
+    <string name="permission_name_overlay">Tampil di atas aplikasi lain</string>
+    <string name="permission_name_accessibility">Layanan Aksesibilitas</string>
+    <string name="permissions_required_title">Izin Diperlukan</string>
+    <string name="permissions_required_message">Izin berikut diperlukan:\n\n%1$s\n\nAktifkan semuanya untuk menggunakan fitur pelacakan tatapan dengan kursor yang dapat disesuaikan.</string>
+    <string name="about_aramata_title">Tentang AramataAI</string>
+    <string name="about_aramata_message">ARAMATA adalah sistem kursor bantu Android berbasis pelacakan mata. Aplikasi ini memakai kamera depan, estimasi gaze di perangkat, kalibrasi, smoothing, target commit, highlight elemen UI, dan aksi aksesibilitas opsional untuk membantu mengendalikan ponsel dengan arah tatapan.\n\nFungsi utama:\n- Memperkirakan arah tatapan dari kamera wajah\n- Menggerakkan kursor overlay di layar\n- Menyorot target UI seperti tombol dan ikon\n- Menyediakan pengaturan kecepatan, smoothing, ukuran, opasitas, dan jangkauan sudut kursor\n- Menyediakan data logging untuk pengetesan dan tuning internal\n\nHal yang membantu penggunaan:\n- Lengkapi izin kamera, overlay, dan aksesibilitas terlebih dahulu\n- Lakukan kalibrasi sebelum menggunakan kursor secara serius\n- Pastikan wajah terlihat jelas, mata terbuka, dan jarak ponsel stabil\n- Gunakan pencahayaan yang cukup; hindari bayangan kuat pada mata\n- Kalibrasi ulang saat posisi berubah, misalnya digenggam, di pangkuan, atau berbaring\n- Atur smoothing dan kecepatan jika kursor bergetar atau terasa lambat\n- Gunakan logging saat menguji akurasi, highlight, atau respons kursor\n\nRuang lingkup hak cipta:\nKode aplikasi ARAMATA, integrasi Android, pipeline kendali cursor, logika smoothing, highlight mapping, antarmuka, dan workflow logging dikembangkan oleh AramataAI.\n\nKomponen pihak ketiga:\nVersi ini menggunakan model gaze estimation TFLite sebagai baseline/komponen pendukung. Model tersebut tidak diklaim sebagai ciptaan asli AramataAI kecuali dilatih ulang atau dilisensikan secara terpisah untuk tujuan tersebut.\n\nDasar rujukan:\nImplementasi ini mengacu pada penelitian smartphone eye-tracking dan interaksi berbasis gaze, termasuk Eye Tracking for Everyone, GAZEL, ASGaze, Pupil, Open Gaze, estimasi gaze Android untuk studi persepsi visual.\n\nVersi: 1.0.0\nHak Cipta 2025 AramataAI. Seluruh hak dilindungi untuk kode aplikasi dan komponen implementasi asli yang dikembangkan oleh AramataAI.</string>
+
+    <string name="eula_title">Perjanjian Lisensi Pengguna Akhir</string>
+    <string name="eula_message">APLIKASI NAVIGASI EYE-TRACKING ARAMATA
+PERJANJIAN LISENSI PENGGUNA AKHIR
+
+HARAP BACA PERJANJIAN INI DENGAN SAKSAMA SEBELUM MENGGUNAKAN APLIKASI.
+
+Aramata dibuat untuk membantu pengguna mengendalikan dan menavigasi HP Android tanpa menyentuh layar dengan menggunakan tatapan mata, kursor overlay, kalibrasi, dan aksi berbantuan aksesibilitas jika diaktifkan.
+
+Dengan menggunakan aplikasi ini, Anda setuju untuk terikat pada syarat dan ketentuan berikut:
+
+1. PENERIMAAN SYARAT
+Dengan menginstal, mengakses, atau menggunakan Aramata, Anda menyatakan telah membaca, memahami, dan setuju untuk terikat pada syarat ini.
+
+2. PENGGUNAAN YANG DIIZINKAN
+- Gunakan aplikasi secara bertanggung jawab dan sesuai hukum setempat
+- Izinkan akses kamera agar aplikasi dapat memperkirakan posisi wajah dan arah tatapan
+- Izinkan akses overlay agar kursor tatapan dapat tampil di atas aplikasi lain
+- Izinkan aksesibilitas jika Anda ingin memakai sorotan UI, aksi tap, dan bantuan navigasi
+- Jangan gunakan aplikasi saat mengemudi, mengoperasikan mesin, atau dalam situasi ketika gerakan kursor yang tidak akurat dapat menimbulkan risiko
+- Beristirahatlah secara berkala saat penggunaan lama untuk mencegah kelelahan mata
+
+3. KEBIJAKAN PRIVASI
+Frame kamera, estimasi tatapan, mapping kursor, dan data kalibrasi diproses secara lokal di perangkat Anda. Aplikasi tidak mengirim gambar kamera, data tatapan, kata sandi, pesan, atau konten pribadi ke server eksternal untuk iklan.
+
+4. PENGGUNAAN AKSESIBILITAS
+API AccessibilityService digunakan hanya untuk mendukung navigasi tanpa sentuhan saat pelacakan mata aktif, termasuk menyorot elemen interaktif dan menjalankan aksi tap/navigasi yang dipicu pengguna. Layanan ini tidak digunakan untuk membaca konten pribadi untuk iklan atau profiling.
+
+5. PENAFIAN JAMINAN
+Eye tracking dapat dipengaruhi oleh pencahayaan, posisi kamera, postur tubuh, kualitas kalibrasi, performa perangkat, dan gerakan pengguna. Perangkat lunak ini disediakan &quot;apa adanya&quot; tanpa jaminan apa pun. Gunakan dengan risiko Anda sendiri.
+
+Dengan menekan &quot;Saya Setuju&quot;, Anda menyatakan telah membaca, memahami, dan setuju untuk terikat pada syarat ini.</string>
+    <string name="eula_accept">Saya Setuju</string>
+    <string name="eula_decline">Tolak</string>
+
+    <string name="permission_setup_required">Pengaturan Diperlukan</string>
+    <string name="permission_camera_title">Izin Kamera</string>
+    <string name="permission_camera_summary">Diperlukan untuk mendeteksi wajah dan memperkirakan arah tatapan sebagai penggerak kursor tanpa sentuhan</string>
+    <string name="permission_overlay_title">Tampil di Atas Aplikasi Lain</string>
+    <string name="permission_overlay_summary">Diperlukan untuk menampilkan kursor tatapan di atas aplikasi lain saat navigasi tanpa menyentuh layar</string>
+    <string name="permission_accessibility_title">Layanan Aksesibilitas</string>
+    <string name="permission_accessibility_summary">Diperlukan untuk menyorot target UI dan menjalankan aksi tap/navigasi yang dipicu kontrol tatapan</string>
+    <string name="permission_tap_to_grant">Ketuk untuk Memberi Izin</string>
+    <string name="accessibility_disclosure_title">Izin Aksesibilitas</string>
+    <string name="accessibility_disclosure_message">Aramata menggunakan API AccessibilityService hanya saat pelacakan mata aktif untuk membantu navigasi HP tanpa menyentuh layar:\n\n1. Mendeteksi dan menyorot elemen UI interaktif di sekitar kursor tatapan.\n2. Melakukan aksi tap atau navigasi saat Anda memicu perintah berbasis tatapan.\n3. Membantu kursor fokus pada ikon, tombol, dan kontrol di aplikasi lain.\n\nPrivasi:\nLayanan ini tidak digunakan untuk mengumpulkan kata sandi, pesan, atau data pribadi untuk iklan. Pemrosesan kamera dan tatapan tetap di perangkat Anda, dan layanan dapat dimatikan kapan saja.</string>
+    <string name="accessibility_disclosure_confirm">Saya Mengerti dan Izinkan</string>
+
+    <string name="wizard_page_indicator">%1$d / %2$d</string>
+    <string name="wizard_page_indicator_placeholder">1 / 2</string>
+    <string name="wizard_finish">Selesai</string>
+    <string name="wizard_next">Berikutnya</string>
+    <string name="wizard_welcome_title">Selamat Datang di Aramata</string>
+    <string name="wizard_welcome_description">Kendalikan HP Android tanpa menyentuh layar. Aramata mengubah tatapan mata menjadi kursor untuk menunjuk, memfokuskan, dan memilih target UI.</string>
+    <string name="wizard_welcome_footer">Siapkan kamera, overlay, aksesibilitas, kalibrasi, dan perilaku kursor sebelum memakai navigasi berbasis tatapan.</string>
+    <string name="wizard_instructions_title">Cara Menggunakan</string>
+    <string name="wizard_tap_method_title">Cara Kerja Navigasi Tanpa Sentuhan</string>
+    <string name="wizard_tap_method_body">Kamera memperkirakan arah tatapan, memetakannya ke layar, lalu menggerakkan kursor overlay. Aramata dapat menyorot target UI di sekitar kursor agar Anda bisa fokus pada tombol, ikon, dan kontrol sebelum memilihnya.</string>
+    <string name="wizard_tips_title">Tips dan Shortcut</string>
+    <string name="wizard_tip_1">Lakukan kalibrasi agar titik tengah dan empat sudut sesuai dengan wajah dan posisi HP Anda</string>
+    <string name="wizard_tip_2">Gunakan cahaya merata agar kedua mata terlihat jelas</string>
+    <string name="wizard_tip_3">Pastikan wajah tetap masuk kamera saat mengubah posisi tubuh</string>
+    <string name="wizard_tip_4">Atur kecepatan dan kehalusan jika kursor terasa terlalu cepat atau berat</string>
+    <string name="wizard_tip_5">Gunakan highlight UI untuk memastikan fokus sebelum memicu aksi tap atau navigasi</string>
+    <string name="wizard_tips_body">- Kalibrasi titik tengah dan empat sudut sebelum menguji akurasi\n- Gunakan cahaya merata agar kedua mata terlihat jelas\n- Pastikan wajah tetap masuk kamera saat mengubah posisi tubuh\n- Atur kecepatan dan kehalusan jika kursor terasa terlalu cepat atau berat\n- Gunakan highlight UI untuk memastikan fokus sebelum memicu aksi tap atau navigasi</string>
+    <string name="wizard_ready_message">Semua siap. Ketuk Selesai untuk mulai menavigasi dengan mata.</string>
+
+    <string name="restricted_settings_title">Tindakan Pengaturan Terbatas Diperlukan</string>
+    <string name="restricted_settings_message">Deteksi Keamanan Android 13+:\n\nAplikasi ini diinstal secara manual menggunakan APK. Untuk menggunakan fitur pelacakan mata, Android mewajibkan Anda mengizinkan pengaturan terbatas secara manual.\n\nCara memperbaiki:\n1. Ketuk Buka Pengaturan di bawah.\n2. Ketuk menu tiga titik di kanan atas.\n3. Pilih Izinkan pengaturan terbatas.\n4. Tekan Kembali untuk kembali ke sini.</string>
+    <string name="restricted_settings_open">Buka Pengaturan</string>
+    <string name="restricted_settings_skip">Sudah / Lewati</string>
+
+    <string name="status_initializing">Menginisialisasi...</string>
+    <string name="calibration_center_instruction">Lihat target tengah lalu masukkan kursor ke kotak</string>
+    <string name="calibration_top_left_instruction">Lihat target kiri atas lalu masukkan kursor ke kotak</string>
+    <string name="calibration_top_right_instruction">Lihat target kanan atas lalu masukkan kursor ke kotak</string>
+    <string name="calibration_bottom_left_instruction">Lihat target kiri bawah lalu masukkan kursor ke kotak</string>
+    <string name="calibration_bottom_right_instruction">Lihat target kanan bawah lalu masukkan kursor ke kotak</string>
+    <string name="calibration_intro_countdown">Ikuti kotak dengan matamu saat kotak bergerak ke seluruh layar.\nKalibrasi mulai dalam %1$d</string>
+    <string name="calibration_waiting_tracking">Menunggu eye tracking siap\nPastikan wajah terlihat kamera</string>
+    <string name="calibration_waiting_face">Kamera belum mendapat data wajah stabil\nHadap kamera dan masukkan kursor ke kotak tengah</string>
+    <string name="calibration_waiting_raw_gaze">Belum ada sampel gaze mentah\nPastikan wajah terlihat kamera</string>
+    <string name="calibration_completed_short">Kalibrasi selesai</string>
+    <string name="data_logging_title">Debug Logging Aramata</string>
+    <string name="data_logging_ready">Siap merekam diagnostik kursor</string>
+    <string name="data_logging_initializing">Menginisialisasi diagnostik...</string>
+    <string name="data_logging_empty">Log debug akan muncul di sini...</string>
+    <string name="data_logging_start">Mulai</string>
+    <string name="data_logging_stop">Stop</string>
+    <string name="data_logging_export">Ekspor</string>
+    <string name="data_logging_clear">Hapus</string>
+    <string name="data_logging_already_running">Diagnostik kursor sudah berjalan</string>
+    <string name="data_logging_not_running">Diagnostik kursor belum berjalan</string>
+    <string name="data_logging_started">Diagnostik kursor dimulai</string>
+    <string name="data_logging_stopped">Diagnostik kursor dihentikan</string>
+    <string name="data_logging_export_preparing">Menyiapkan ekspor diagnostik...</string>
+    <string name="data_logging_cleared">Data debug dihapus</string>
+    <string name="data_logging_export_title">Bagikan Ekspor Debug</string>
+    <string name="data_logging_export_action">Ekspor dan Bagikan</string>
+    <string name="data_logging_clear_title">Hapus Data Debug</string>
+    <string name="data_logging_clear_action">Hapus Semua</string>
+    <string name="telemetry_consent_title">Diagnostik Uji Tertutup</string>
+    <string name="telemetry_consent_message">Selama uji tertutup, Aramata dapat mengirim diagnostik teknis saat kalibrasi dimulai dan saat pelacakan tatapan dihentikan. Data mencakup model perangkat, versi Android, versi aplikasi, status kalibrasi, pergerakan kursor/highlight, aksi gesture, dan event performa.\n\nAramata tidak mengirim gambar kamera, video, konten layar, kata sandi, pesan, atau konten pribadi aplikasi lain.\n\nAnda dapat menolak dan tetap menggunakan aplikasi tanpa upload diagnostik otomatis.</string>
+    <string name="telemetry_consent_allow">Izinkan diagnostik</string>
+    <string name="telemetry_consent_decline">Jangan sekarang</string>
+</resources>

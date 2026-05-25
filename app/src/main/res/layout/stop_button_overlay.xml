@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="wrap_content"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="4dp">
+
+    <FrameLayout
+        android:id="@+id/overlay_menu_button"
+        android:layout_width="56dp"
+        android:layout_height="56dp"
+        android:background="@drawable/overlay_floating_button_background"
+        android:clickable="true"
+        android:elevation="10dp"
+        android:focusable="true">
+
+        <ImageView
+            android:id="@+id/overlay_menu_icon"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_gravity="center"
+            android:contentDescription="@string/overlay_controls_open"
+            android:src="@drawable/ic_overlay_controls"
+            android:tint="@color/white" />
+    </FrameLayout>
+
+    <LinearLayout
+        android:id="@+id/overlay_action_group"
+        android:layout_width="184dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:background="@drawable/overlay_action_panel_background"
+        android:elevation="8dp"
+        android:orientation="vertical"
+        android:padding="10dp"
+        android:visibility="gone">
+
+        <Button
+            android:id="@+id/overlay_cursor_visibility_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/overlay_action_item_background"
+            android:drawablePadding="10dp"
+            android:drawableStart="@drawable/ic_visibility_off"
+            android:drawableTint="@color/white"
+            android:gravity="start|center_vertical"
+            android:minHeight="0dp"
+            android:minWidth="0dp"
+            android:paddingStart="14dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="12dp"
+            android:text="@string/overlay_cursor_hide"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/overlay_pause_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/overlay_action_item_background"
+            android:drawablePadding="10dp"
+            android:drawableStart="@drawable/ic_pause"
+            android:drawableTint="@color/white"
+            android:gravity="start|center_vertical"
+            android:minHeight="0dp"
+            android:minWidth="0dp"
+            android:paddingStart="14dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="12dp"
+            android:text="@string/overlay_action_pause_cursor"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/overlay_settings_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/overlay_action_item_background"
+            android:drawablePadding="10dp"
+            android:drawableStart="@drawable/ic_settings"
+            android:drawableTint="@color/white"
+            android:gravity="start|center_vertical"
+            android:minHeight="0dp"
+            android:minWidth="0dp"
+            android:paddingStart="14dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="12dp"
+            android:text="@string/overlay_action_settings"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+
+        <Button
+            android:id="@+id/overlay_stop_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:background="@drawable/overlay_action_item_background"
+            android:drawablePadding="10dp"
+            android:drawableStart="@drawable/ic_stop"
+            android:drawableTint="@color/white"
+            android:gravity="start|center_vertical"
+            android:minHeight="0dp"
+            android:minWidth="0dp"
+            android:paddingStart="14dp"
+            android:paddingTop="12dp"
+            android:paddingEnd="14dp"
+            android:paddingBottom="12dp"
+            android:text="@string/overlay_action_stop_overlay"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+</LinearLayout>

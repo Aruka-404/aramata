@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Existing colors -->
+    <color name="colorPrimary">#4CAF50</color>
+    <color name="colorPrimaryDark">#388E3C</color>
+    <color name="colorAccent">#7C4DFF</color>
+
+    <color name="blue_grey_400">#78909C</color>
+    <color name="light_grey_400">#E6E6E6</color>
+    <color name="light_green_700">#689F38</color>
+    <color name="gray">#BFBFBF</color>
+    <color name="white">#FFFFFF</color>
+    <color name="blue">#4286f4</color>
+    <color name="red">#f44242</color>
+    <color name="black">#000000</color>
+
+    <!-- Additional colors for dark theme and better contrast -->
+    <color name="dark_background">#121212</color>
+    <color name="dark_surface">#1E1E1E</color>
+    <color name="light_gray">#F5F5F5</color>
+    <color name="medium_gray">#9E9E9E</color>
+    <color name="dark_gray">#424242</color>
+
+    <!-- Semantic colors -->
+    <color name="success">#4CAF50</color>
+    <color name="warning">#FF9800</color>
+    <color name="error">#F44336</color>
+    <color name="info">#2196F3</color>
+
+    <!-- Main menu button palette -->
+    <color name="main_button_primary_start">#1F7AE0</color>
+    <color name="main_button_primary_end">#0E5DCC</color>
+    <color name="main_button_primary_ripple">#331F7AE0</color>
+    <color name="main_button_primary_stroke">#4DFFFFFF</color>
+    <color name="main_button_secondary_fill">#F7FAFF</color>
+    <color name="main_button_secondary_stroke">#D6E4FF</color>
+    <color name="main_button_secondary_text">#143A6F</color>
+    <color name="main_button_secondary_ripple">#1A1F7AE0</color>
+
+    <!-- Cursor settings screen palette -->
+    <color name="cursor_settings_bg_top">#EEF5FF</color>
+    <color name="cursor_settings_bg_bottom">#FCFDFF</color>
+    <color name="cursor_settings_hero_start">#173A73</color>
+    <color name="cursor_settings_hero_end">#0E5DCC</color>
+    <color name="cursor_settings_hero_overlay">#22FFFFFF</color>
+    <color name="cursor_settings_hero_body">#DCE8FF</color>
+    <color name="cursor_settings_card">#FFFFFF</color>
+    <color name="cursor_settings_card_stroke">#DCE7F5</color>
+    <color name="cursor_settings_panel">#F5F9FF</color>
+    <color name="cursor_settings_panel_stroke">#D7E4F6</color>
+    <color name="cursor_settings_title">#10233F</color>
+    <color name="cursor_settings_body">#5F6F86</color>
+    <color name="cursor_settings_badge_fill">#E8F1FF</color>
+    <color name="cursor_settings_badge_stroke">#CBDDFF</color>
+    <color name="cursor_settings_badge_text">#0E5DCC</color>
+    <color name="cursor_settings_header_button_fill">#1FFFFFFF</color>
+    <color name="cursor_settings_header_button_stroke">#40FFFFFF</color>
+    <color name="cursor_settings_status_fill">#1AFFFFFF</color>
+    <color name="cursor_settings_status_stroke">#33FFFFFF</color>
+
+</resources>

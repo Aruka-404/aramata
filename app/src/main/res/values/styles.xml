@@ -1,0 +1,243 @@
+<resources>
+    <!-- Base theme using AppCompat (compatible with your current setup) -->
+    <style name="BaseAppTheme" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="colorPrimary">#03A9F4</item>
+        <item name="colorPrimaryDark">#03A9F4</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <!-- Status bar and navigation bar -->
+        <item name="android:statusBarColor">@color/dark_surface</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Text colors for proper contrast -->
+        <item name="android:textColorPrimary">@color/black</item>
+        <item name="android:textColorSecondary">@color/gray</item>
+        <item name="android:textColorHint">@color/gray</item>
+
+        <!-- Window background -->
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+    <!-- Main app theme -->
+    <style name="AppTheme" parent="BaseAppTheme">
+        <!-- Main theme inherits all base properties -->
+    </style>
+
+    <!-- Dark theme variant -->
+    <style name="AppTheme.Dark" parent="Theme.AppCompat.NoActionBar">
+        <item name="colorPrimary">#03A9F4</item>
+        <item name="colorPrimaryDark">@color/black</item>
+        <item name="colorAccent">@color/colorAccent</item>
+
+        <item name="android:statusBarColor">@color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <item name="android:textColorPrimary">@color/white</item>
+        <item name="android:textColorSecondary">@color/light_grey_400</item>
+        <item name="android:textColorHint">@color/light_grey_400</item>
+
+        <item name="android:windowBackground">@color/dark_background</item>
+    </style>
+
+    <!-- Splash theme -->
+    <style name="AppTheme.Splash" parent="Theme.AppCompat.Light.NoActionBar">
+        <!-- Pakai gradient sebagai background -->
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- Dialog theme -->
+    <style name="AppTheme.Dialog" parent="Theme.AppCompat.Dialog">
+        <item name="colorPrimary">#2196F3</item>
+        <item name="colorAccent">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/white</item>
+    </style>
+
+    <!-- Button Styles using AppCompat -->
+    <style name="Widget.App.Button" parent="Widget.AppCompat.Button.Colored">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:background">@drawable/splash_background</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingEnd">24dp</item>
+    </style>
+
+    <style name="Widget.App.Button.Borderless" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:textColor">#03A9F4</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <style name="Widget.App.MainMenuButton" parent="Widget.AppCompat.Button">
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.01</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingStart">24dp</item>
+        <item name="android:paddingTop">16dp</item>
+        <item name="android:paddingEnd">24dp</item>
+        <item name="android:paddingBottom">16dp</item>
+        <item name="android:elevation">6dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <style name="Widget.App.MainMenuButton.Primary" parent="Widget.App.MainMenuButton">
+        <item name="android:background">@drawable/main_button_primary_background</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Widget.App.MainMenuButton.Secondary" parent="Widget.App.MainMenuButton">
+        <item name="android:background">@drawable/main_button_secondary_background</item>
+        <item name="android:textColor">@color/main_button_secondary_text</item>
+    </style>
+
+    <style name="Widget.App.WizardButton" parent="Widget.App.MainMenuButton">
+        <item name="android:textSize">15sp</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:elevation">3dp</item>
+    </style>
+
+    <style name="Widget.App.WizardButton.Primary" parent="Widget.App.WizardButton">
+        <item name="android:background">@drawable/main_button_primary_background</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="Widget.App.WizardButton.Secondary" parent="Widget.App.WizardButton">
+        <item name="android:background">@drawable/main_button_secondary_background</item>
+        <item name="android:textColor">@color/main_button_secondary_text</item>
+    </style>
+
+    <style name="Widget.App.CursorSettings.HeaderButton" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:background">@drawable/cursor_settings_header_button_background</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingStart">14dp</item>
+        <item name="android:paddingTop">10dp</item>
+        <item name="android:paddingEnd">18dp</item>
+        <item name="android:paddingBottom">10dp</item>
+    </style>
+
+    <style name="Widget.App.CursorSettings.HeaderButton.Compact" parent="Widget.App.CursorSettings.HeaderButton">
+        <item name="android:textSize">13sp</item>
+        <item name="android:minHeight">36dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingTop">8dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+
+    <style name="Widget.App.CursorSettings.Spinner" parent="Widget.AppCompat.Spinner">
+        <item name="android:background">@drawable/cursor_settings_spinner_background</item>
+        <item name="android:minHeight">56dp</item>
+        <item name="android:paddingStart">18dp</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingEnd">48dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="android:popupBackground">@color/white</item>
+    </style>
+
+    <style name="Widget.App.CursorSettings.ValueBadge" parent="">
+        <item name="android:background">@drawable/cursor_settings_value_badge_background</item>
+        <item name="android:textColor">@color/cursor_settings_badge_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:minHeight">32dp</item>
+        <item name="android:minWidth">68dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+
+    <style name="Widget.App.CursorSettings.StatusBadge" parent="">
+        <item name="android:background">@drawable/cursor_settings_status_badge_background</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingTop">6dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingBottom">6dp</item>
+    </style>
+
+    <style name="TextAppearance.App.CursorSettings.HeroTitle" parent="">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+        <item name="android:letterSpacing">0.01</item>
+    </style>
+
+    <style name="TextAppearance.App.CursorSettings.HeroBody" parent="">
+        <item name="android:textColor">@color/cursor_settings_hero_body</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="TextAppearance.App.CursorSettings.SectionTitle" parent="">
+        <item name="android:textColor">@color/cursor_settings_title</item>
+        <item name="android:textSize">20sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.App.CursorSettings.SectionBody" parent="">
+        <item name="android:textColor">@color/cursor_settings_body</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingExtra">2dp</item>
+    </style>
+
+    <style name="TextAppearance.App.CursorSettings.SettingLabel" parent="">
+        <item name="android:textColor">@color/cursor_settings_title</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-medium</item>
+    </style>
+
+    <style name="TextAppearance.App.CursorSettings.SettingHint" parent="">
+        <item name="android:textColor">@color/cursor_settings_body</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:lineSpacingExtra">1dp</item>
+    </style>
+
+    <!-- Text Styles -->
+    <style name="TextAppearance.App.Headline1" parent="TextAppearance.AppCompat.Headline">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">32sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.App.Headline2" parent="TextAppearance.AppCompat.Title">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TextAppearance.App.Body1" parent="TextAppearance.AppCompat.Body1">
+        <item name="android:textColor">@color/black</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.App.Body2" parent="TextAppearance.AppCompat.Body2">
+        <item name="android:textColor">@color/gray</item>
+        <item name="android:textSize">14sp</item>
+    </style>
+
+</resources>

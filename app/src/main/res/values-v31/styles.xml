@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+                <!-- Splash theme for Android 12+ (API 31+) -->
+                <style name="AppTheme.Splash" parent="Theme.AppCompat.Light.NoActionBar">
+                        <!-- Android 12+ splash screen attributes -->
+                        <item name="android:windowSplashScreenBackground">@color/ic_launcher_background</item>
+                        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher_foreground</item>
+                        <!-- Remove the old background and fullscreen for Android 12+ -->
+                </style>
+</resources>

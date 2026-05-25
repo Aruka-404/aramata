@@ -1,0 +1,168 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="language">Language</string>
+    <string name="language_english">English</string>
+    <string name="language_indonesian">Bahasa Indonesia</string>
+    <string name="language_changed">Language changed to %1$s</string>
+    <string name="language_short_english">ENG</string>
+    <string name="language_short_indonesian">ID</string>
+    <string name="language_toggle_format">Lang : %1$s</string>
+    <string name="language_toggle_placeholder">Lang : ENG</string>
+    <string name="cursor_settings_subtitle">Tune how the gaze cursor reacts, moves, and appears.</string>
+    <string name="cursor_settings_live_status">Live updates</string>
+    <string name="cursor_settings_live_description">Tune cursor settings.</string>
+    <string name="cursor_settings_quick_setup_title">Quick setup</string>
+    <string name="cursor_settings_quick_setup_summary">Choose a preset before fine-tuning.</string>
+    <string name="cursor_settings_motion_title">Cursor movement</string>
+    <string name="cursor_settings_motion_summary">Balance speed, smoothing, and stability so the gaze cursor can reach targets without drifting.</string>
+    <string name="cursor_settings_appearance_title">Cursor appearance</string>
+    <string name="cursor_settings_appearance_summary">Adjust size, boundaries, and visibility for easier targeting.</string>
+    <string name="cursor_settings_smart_title">Smart assist</string>
+    <string name="cursor_settings_gesture_actions_title">Gesture actions</string>
+    <string name="gesture_double_blink_tap">Double blink to tap</string>
+    <string name="gesture_left_wink_blink_back">Left wink + blink: Back</string>
+    <string name="gesture_right_wink_blink_home">Right wink + blink: Home</string>
+    <string name="gesture_left_wink_left_wink_scroll_up">Left wink + left wink: Scroll up</string>
+    <string name="gesture_right_wink_right_wink_scroll_down">Right wink + right wink: Scroll down</string>
+    <string name="gesture_debug_overlay">Show gesture debug overlay</string>
+    <string name="responsiveness_hint">Controls how quickly the cursor reacts to gaze shifts.</string>
+    <string name="smoothness_hint">Higher values reduce jitter and make movement steadier.</string>
+    <string name="speed_hint">Sets the base cursor travel speed across the screen.</string>
+    <string name="animation_duration_hint">Longer animation feels smoother but slightly slower.</string>
+    <string name="cursor_size_hint">Increase the cursor when you want easier visual tracking.</string>
+    <string name="margins_hint">Keeps the cursor away from screen edges for safer targeting.</string>
+    <string name="min_movement_threshold_hint">Ignore tiny eye movements to reduce accidental drift.</string>
+    <string name="cursor_opacity_hint">Lower opacity makes the overlay less distracting.</string>
+    <string name="prediction_enabled_summary">Predicts cursor direction to reduce perceived lag.</string>
+
+    <string name="cursor_preset_precision">Precision</string>
+    <string name="cursor_preset_calibration">Calibration</string>
+    <string name="cursor_preset_smooth">Smooth</string>
+    <string name="cursor_preset_balanced">Balanced</string>
+    <string name="cursor_preset_custom">Custom</string>
+    <string name="cursor_preset_applied">%1$s preset applied</string>
+    <string name="speed_label_slow">Slow</string>
+    <string name="speed_label_neutral">Neutral</string>
+    <string name="speed_label_fast">Fast</string>
+    <string name="cursor_speed_value_format">%1$s (%2$s)</string>
+    <string name="cursor_value_milliseconds">%1$d ms</string>
+    <string name="cursor_value_pixels">%1$d px</string>
+    <string name="cursor_value_percent">%1$d%%</string>
+    <string name="cursor_settings_default_restored">Default settings restored</string>
+
+    <string name="service_already_running">Service is already running</string>
+    <string name="main_starting">Starting...</string>
+    <string name="starting_eye_tracking">Starting eye tracking...</string>
+    <string name="permissions_required_for_calibration">Permissions required for calibration</string>
+    <string name="main_overlay_running_button">Overlay Running</string>
+    <string name="main_start_eye_tracking_button">Start Eye Tracking</string>
+    <string name="main_calibration_required_button">Calibration Required</string>
+    <string name="calibration_required_before_tracking">Calibrate first before starting eye tracking.</string>
+    <string name="permission_name_camera">Camera</string>
+    <string name="permission_name_overlay">Display over other apps</string>
+    <string name="permission_name_accessibility">Accessibility Service</string>
+    <string name="permissions_required_title">Permissions Required</string>
+    <string name="permissions_required_message">The following permissions are required:\n\n%1$s\n\nPlease enable them to use gaze tracking features with a customizable cursor.</string>
+    <string name="about_aramata_title">About AramataAI</string>
+    <string name="about_aramata_message">ARAMATA is an Android assistive cursor system based on mobile eye tracking. The application uses the front camera, on-device gaze estimation, calibration, smoothing, target commit logic, UI highlighting, and optional accessibility actions to help control the phone with eye gaze.\n\nWhat it does:\n- Estimates gaze direction from the face camera\n- Moves an overlay cursor across the screen\n- Highlights likely UI targets such as buttons and icons\n- Provides cursor settings for speed, smoothing, size, opacity, and corner reach behavior\n- Provides data logging for internal testing and tuning\n\nRecommended use:\n- Complete camera, overlay, and accessibility permissions first\n- Run calibration before using the cursor seriously\n- Keep the face visible, eyes open, and phone distance stable\n- Use good lighting; avoid strong shadows over the eyes\n- Recalibrate when posture changes, such as handheld, lap, or lying position\n- Adjust cursor smoothing and speed if the cursor jitters or feels slow\n- Use logging when testing accuracy, highlight behavior, or cursor response\n\nCopyright scope:\nThe original ARAMATA application code, Android integration, cursor control pipeline, smoothing logic, highlight mapping, UI, and logging workflow were developed by AramataAI.\n\nThird-party components:\nThis version uses a gaze estimation TFLite model as a baseline/supporting component. The model is not claimed as an original work of AramataAI unless separately retrained or licensed for that purpose.\n\nResearch basis:\nThis implementation is informed by smartphone eye-tracking and gaze-interaction research, including Eye Tracking for Everyone, GAZEL, ASGaze, Pupil, Open Gaze, Android gaze estimation for visual perception studies.\n\nVersion: 1.0.0\nCopyright 2025 AramataAI. All rights reserved for original application code and implementation components developed by AramataAI.</string>
+
+    <string name="eula_title">End User License Agreement</string>
+    <string name="eula_message">ARAMATA EYE-TRACKING NAVIGATION APPLICATION
+END USER LICENSE AGREEMENT
+
+PLEASE READ THIS AGREEMENT CAREFULLY BEFORE USING THE APPLICATION.
+
+Aramata is designed to help users control and navigate an Android phone without touching the screen by using eye gaze, an overlay cursor, calibration, and optional accessibility-assisted actions.
+
+By using this application, you agree to be bound by the following terms and conditions:
+
+1. ACCEPTANCE OF TERMS
+By installing, accessing, or using Aramata, you acknowledge that you have read, understood, and agree to be bound by these terms.
+
+2. PERMITTED USE
+- Use the app responsibly and in accordance with local laws
+- Allow camera access so the app can estimate face and gaze direction
+- Allow overlay access so the gaze cursor can appear above other apps
+- Allow accessibility access if you want UI highlighting, tap actions, and navigation assistance
+- Do not use the app while driving, operating machinery, or in situations where inaccurate cursor movement could create risk
+- Take regular breaks during extended use to prevent eye strain
+
+3. PRIVACY POLICY
+Camera frames, gaze estimation, cursor mapping, and calibration data are processed locally on your device. The app does not transmit camera images, gaze data, passwords, messages, or personal content to external servers for advertising.
+
+4. ACCESSIBILITY USE
+The AccessibilityService API is used only to support hands-free navigation while eye tracking is active, including highlighting interactive elements and performing user-triggered tap/navigation actions. It is not used to read private content for advertising or profiling.
+
+5. DISCLAIMER OF WARRANTIES
+Eye tracking may be affected by lighting, camera position, posture, calibration quality, device performance, and user movement. This software is provided &quot;as is&quot; without warranty of any kind. Use at your own risk.
+
+By clicking &quot;I Accept&quot;, you acknowledge that you have read, understood, and agree to be bound by these terms.</string>
+    <string name="eula_accept">I Accept</string>
+    <string name="eula_decline">Decline</string>
+
+    <string name="permission_setup_required">Setup Required</string>
+    <string name="permission_camera_title">Camera Permission</string>
+    <string name="permission_camera_summary">Required to detect your face and estimate gaze direction for hands-free cursor control</string>
+    <string name="permission_overlay_title">Draw Over Other Apps</string>
+    <string name="permission_overlay_summary">Required to show the gaze cursor above other apps while navigating without touching the screen</string>
+    <string name="permission_accessibility_title">Accessibility Service</string>
+    <string name="permission_accessibility_summary">Required to highlight UI targets and perform tap/navigation actions triggered by gaze control</string>
+    <string name="permission_tap_to_grant">Tap to Grant</string>
+    <string name="accessibility_disclosure_title">Accessibility Permission</string>
+    <string name="accessibility_disclosure_message">Aramata uses the AccessibilityService API only while eye tracking is active to support hands-free phone navigation:\n\n1. Detect and highlight interactive UI elements near the gaze cursor.\n2. Perform tap or navigation actions when you trigger a gaze-based command.\n3. Help the cursor focus on icons, buttons, and controls across other apps.\n\nPrivacy:\nThis service is not used to collect passwords, messages, or personal data for advertising. Camera and gaze processing stays on your device, and the service can be disabled at any time.</string>
+    <string name="accessibility_disclosure_confirm">I Understand and Allow</string>
+
+    <string name="wizard_page_indicator">%1$d / %2$d</string>
+    <string name="wizard_page_indicator_placeholder">1 / 2</string>
+    <string name="wizard_finish">Finish</string>
+    <string name="wizard_next">Next</string>
+    <string name="wizard_welcome_title">Welcome to Aramata</string>
+    <string name="wizard_welcome_description">Control your Android phone without touching the screen. Aramata turns your eye gaze into a cursor for pointing, focusing, and selecting UI targets.</string>
+    <string name="wizard_welcome_footer">Set up camera, overlay, accessibility, calibration, and cursor behavior before using hands-free gaze navigation.</string>
+    <string name="wizard_instructions_title">How to Use</string>
+    <string name="wizard_tap_method_title">How Hands-Free Navigation Works</string>
+    <string name="wizard_tap_method_body">The camera estimates where you are looking, maps your gaze to the screen, and moves an overlay cursor. Aramata can highlight nearby UI targets so you can focus on buttons, icons, and controls before selecting them.</string>
+    <string name="wizard_tips_title">Tips &amp; Shortcuts</string>
+    <string name="wizard_tip_1">Calibrate first so center and corner gaze are mapped correctly for your face and device position</string>
+    <string name="wizard_tip_2">Use even lighting so both eyes are visible</string>
+    <string name="wizard_tip_3">Keep your face inside the camera preview when changing posture</string>
+    <string name="wizard_tip_4">Adjust speed and smoothing if the cursor feels too fast or too heavy</string>
+    <string name="wizard_tip_5">Use highlighted UI targets to confirm focus before triggering tap or navigation actions</string>
+    <string name="wizard_tips_body">- Calibrate center and four corners before testing accuracy\n- Use even lighting so both eyes are visible\n- Keep your face inside the camera preview when changing posture\n- Adjust speed and smoothing if the cursor feels too fast or too heavy\n- Use highlighted UI targets to confirm focus before triggering tap or navigation actions</string>
+    <string name="wizard_ready_message">You\'re all set. Tap Finish to start navigating with your eyes.</string>
+
+    <string name="restricted_settings_title">Restricted Settings Action Required</string>
+    <string name="restricted_settings_message">Android 13+ Security Detection:\n\nThis app was installed manually using an APK. To use eye tracking features, Android requires you to manually allow restricted settings.\n\nHow to fix:\n1. Tap Open Settings below.\n2. Tap the three-dot menu in the top-right corner.\n3. Select Allow restricted settings.\n4. Press Back to return here.</string>
+    <string name="restricted_settings_open">Open Settings</string>
+    <string name="restricted_settings_skip">I\'ve Done It / Skip</string>
+
+    <string name="status_initializing">Initializing...</string>
+    <string name="calibration_center_instruction">Look at the center target and move the cursor into the box</string>
+    <string name="calibration_top_left_instruction">Look at the top-left target and move the cursor into the box</string>
+    <string name="calibration_top_right_instruction">Look at the top-right target and move the cursor into the box</string>
+    <string name="calibration_bottom_left_instruction">Look at the bottom-left target and move the cursor into the box</string>
+    <string name="calibration_bottom_right_instruction">Look at the bottom-right target and move the cursor into the box</string>
+    <string name="calibration_intro_countdown">Follow the box with your eyes as it moves across the screen.\nCalibration starts in %1$d</string>
+    <string name="calibration_waiting_tracking">Waiting for eye tracking\nMake sure your face is visible to the camera</string>
+    <string name="calibration_waiting_face">Camera has not received stable face data\nFace the camera and move the cursor into the center box</string>
+    <string name="calibration_waiting_raw_gaze">No raw gaze sample yet\nMake sure your face is visible to the camera</string>
+    <string name="calibration_completed_short">Calibration complete</string>
+    <string name="data_logging_title">Aramata Debug Logging</string>
+    <string name="data_logging_ready">Ready to record cursor diagnostics</string>
+    <string name="data_logging_initializing">Initializing diagnostics...</string>
+    <string name="data_logging_empty">Debug logs will appear here...</string>
+    <string name="data_logging_start">Start</string>
+    <string name="data_logging_stop">Stop</string>
+    <string name="data_logging_export">Export</string>
+    <string name="data_logging_clear">Clear</string>
+    <string name="data_logging_already_running">Cursor diagnostics already running</string>
+    <string name="data_logging_not_running">Cursor diagnostics are not running</string>
+    <string name="data_logging_started">Cursor diagnostics started</string>
+    <string name="data_logging_stopped">Cursor diagnostics stopped</string>
+    <string name="data_logging_export_preparing">Preparing diagnostic export...</string>
+    <string name="data_logging_cleared">Debug data cleared</string>
+    <string name="data_logging_export_title">Share Debug Export</string>
+    <string name="data_logging_export_action">Export and Share</string>
+    <string name="data_logging_clear_title">Clear Debug Data</string>
+    <string name="data_logging_clear_action">Clear All</string>
+</resources>

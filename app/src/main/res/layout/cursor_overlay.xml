@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="40dp"
+    android:layout_height="40dp"
+    android:layout_gravity="center">
+
+    <!-- Outer ring for iOS 18-like appearance -->
+    <View
+        android:id="@+id/cursor_ring"
+        android:layout_width="36dp"
+        android:layout_height="36dp"
+        android:layout_gravity="center"
+        android:background="@drawable/cursor_ring_background"
+        android:elevation="4dp" />
+
+    <!-- Main cursor image -->
+    <ImageView
+        android:id="@+id/cursor_image"
+        android:layout_width="28dp"
+        android:layout_height="28dp"
+        android:layout_gravity="center"
+        android:src="@drawable/ic_gaze_cursor"
+        android:background="@drawable/cursor_main_background"
+        android:contentDescription="Gaze cursor"
+        android:elevation="8dp"
+        android:scaleType="centerInside" />
+
+    <!-- Center dot for precision -->
+    <View
+        android:id="@+id/cursor_center"
+        android:layout_width="6dp"
+        android:layout_height="6dp"
+        android:layout_gravity="center"
+        android:background="@drawable/cursor_center_background"
+        android:elevation="12dp" />
+
+</FrameLayout>

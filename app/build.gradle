@@ -1,0 +1,116 @@
+plugins {
+    alias(libs.plugins.android.application)
+    alias(libs.plugins.kotlin.android)
+    id("org.jetbrains.kotlin.plugin.serialization") version "1.9.0"
+}
+
+configurations {
+    all {
+        // Membuang library xmlpull ganda yang dibawa oleh library lain (seperti Glide atau MLKit lama)
+        exclude group: 'xpp3', module: 'xpp3'
+        exclude group: 'xmlpull', module: 'xmlpull'
+        exclude group: 'net.sf.kxml', module: 'kxml2'
+    }
+}
+
+android {
+    namespace 'com.aruka.aramata'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "com.aruka.aramata"
+        minSdk 24
+        targetSdk 35
+        ndk {
+            // Ensure 16KB alignment for native libraries
+            abiFilters 'arm64-v8a' // Focus on 64-bit ARM as mentioned in your profile
+        }
+        versionCode 3
+        versionName "1.0.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+    }
+
+    packaging {
+        // Ensure proper alignment
+        jniLibs {
+            useLegacyPackaging = false
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled true
+            ndk {
+                debugSymbolLevel 'SYMBOL_TABLE'
+            }
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    kotlinOptions {
+        jvmTarget = '11'
+    }
+
+    androidResources {
+        noCompress += ["tflite", "task"]
+    }
+
+    testOptions {
+        unitTests.returnDefaultValues = true
+    }
+}
+
+
+dependencies {
+    //gif Loading
+    implementation (libs.glide)
+    //TF Lite
+    implementation libs.tensorflow.lite
+    implementation libs.tensorflow.lite.gpu
+    implementation libs.tensorflow.lite.gpu.api
+    // Face features
+    implementation libs.face.detection
+    implementation libs.tasks.vision
+
+    // Kotlinx Serialization for JSON
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.7.3")
+
+    implementation libs.androidx.datastore.preferences
+    implementation libs.androidx.datastore.preferences.core
+    implementation libs.gson
+    implementation libs.guava
+    implementation libs.androidx.runner
+    implementation libs.androidx.media3.exoplayer
+    implementation libs.androidx.preference.ktx
+    implementation libs.androidx.camera.core
+    implementation libs.material
+    implementation libs.androidx.activity
+    implementation libs.androidx.core.splashscreen
+    testImplementation libs.junit
+
+    // For how to setup gradle dependencies in Android X, see:
+    // https://developer.android.com/training/testing/set-up-project#gradle-dependencies
+    // Core library
+    androidTestImplementation libs.androidx.core
+
+    // AndroidJUnitRunner and JUnit Rules
+    androidTestImplementation libs.androidx.runner
+    androidTestImplementation libs.androidx.rules
+
+    // Assertions
+    androidTestImplementation libs.androidx.junit
+
+    // ViewModel and LiveData
+    implementation libs.androidx.lifecycle.livedata
+    implementation libs.androidx.lifecycle.viewmodel
+
+    implementation libs.androidx.appcompat
+    implementation libs.androidx.annotation
+    implementation libs.androidx.constraintlayout
+}

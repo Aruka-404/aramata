@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@drawable/cursor_settings_panel_background" />
+    <item
+        android:drawable="@drawable/ic_expand_more"
+        android:gravity="end|center_vertical"
+        android:right="18dp" />
+</layer-list>
